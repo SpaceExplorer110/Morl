@@ -1,5 +1,4 @@
-﻿// See https://aka.ms/new-console-template for more information
-string input;
+﻿string input;
 Thread.Sleep(500);
 Console.WriteLine("Morl:");
 Thread.Sleep(500);
